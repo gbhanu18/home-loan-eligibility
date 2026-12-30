@@ -15,3 +15,10 @@ Python, pandas, scikit-learn, Streamlit
 
 ## Limitations
 This is a demo, not a real lending tool. The form takes only a few inputs, and the model catches about half of defaulters.
+
+## Dataset
+Home Credit loan data (7 CSV files). The files are not included in this repository because of their size.
+
+Source: https://www.kaggle.com/c/home-credit-default-risk
+
+To run the notebook, download the data and update the file paths in the loading cell.
